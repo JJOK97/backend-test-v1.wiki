@@ -4,4 +4,4 @@
 <br>
 
 ## 기술적인 문제
-[1. 
+[1. ktlint 문제 해결](https://github.com/JJOK97/backend-test-v1/wiki/ktlint-%EC%97%90%EB%9F%AC-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
