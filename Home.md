@@ -1,5 +1,5 @@
 ## 도메인 정보
-[1. 결제 비즈니스 모델의 이해](https://github.com/JJOK97/backend-test-v1/wiki/%EA%B2%B0%EC%A0%9C-%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4-%EB%AA%A8%EB%8D%B8-%EC%9D%B4%ED%95%B4)
+[1. 결제 비즈니스 모델의 이해](https://github.com/JJOK97/backend-test-v1/wiki/%EA%B2%B0%EC%A0%9C-%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4-%EB%AA%A8%EB%8D%B8-%EC%9D%B4%ED%95%B4)  
 [2. MariaDB와 PostgreSQL 선택에 대한 고찰](https://github.com/JJOK97/backend-test-v1/wiki/Maria-DB%EC%99%80-PostgreSQL-%EC%84%A0%ED%83%9D%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EC%B0%B0)
 
 <br>
