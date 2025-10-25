@@ -6,5 +6,5 @@
 <br>
 
 ## Trouble Shooting
-[0. Commit Convention](https://github.com/JJOK97/backend-test-v1/wiki/Commit-Convention)
+[0. Commit Convention](https://github.com/JJOK97/backend-test-v1/wiki/Commit-Convention)  
 [1. ktlint 문제 해결](https://github.com/JJOK97/backend-test-v1/wiki/ktlint-%EC%97%90%EB%9F%AC-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
