@@ -32,14 +32,13 @@ java.security.InvalidAlgorithmParameterException: Cannot reuse iv for GCM encryp
 Key: (동일)
 
 IV #1: abc123 → 암호문: xF7gH2kL9...
-IV #2: def456 → 암호문: yK9mP5nQ8...  (완전히 다름)
+IV #2: def456 → 암호문: yK9mP5nQ8... 
 ```  
 
 **그러나 Test PG API에 의해 고정된 IV를 제공받음으로서 문제가 발생하였다.**
 
-### 4. 문제가 된 코드
+### 3. AS-IS
 
-**AS-IS**
 ```kotlin
 @Component
 class TestPgClient(...) {
@@ -50,12 +49,12 @@ class AesGcmEncryption(
     private val apiKey: String,
     private val ivBase64Url: String,
 ) {
-    private val cipher = Cipher.getInstance("AES/GCM/NoPadding")  // singleton처럼 고정된 객체를 유지
+    private val cipher = Cipher.getInstance("AES/GCM/NoPadding")  // singleton처럼 고정된 객체를 유지하도록 설정
 
     fun encrypt(plainText: String): String {
         val iv = Base64.getUrlDecoder().decode(ivBase64Url)  // Test PG API에 의해 고정된 IV를 제공함
         val gcmSpec = GCMParameterSpec(128, iv)
-        cipher.init(Cipher.ENCRYPT_MODE, secretKey, gcmSpec)  // 재사용 시도 X
+        cipher.init(Cipher.ENCRYPT_MODE, secretKey, gcmSpec)
         // ...
     }
 }
@@ -65,13 +64,10 @@ class AesGcmEncryption(
 1. `Cipher` 인스턴스를 클래스 필드로 선언
 2. TestPG API 요구사항으로 IV가 고정값
 3. 여러 요청에서 동일한 Cipher 객체를 같은 IV로 재초기화 시도
-4. Java Cipher가 보안상 이를 차단 → 예외 발생
+4. Java Cipher가 보안상 이를 차단 → 고정된 IV + 고정된 Cipher로 GCM 예외 발생
 
----
 
-## 해결 방법
-
-### TO-BE
+### 4. TO-BE
 
 ```kotlin
 class AesGcmEncryption(
@@ -100,22 +96,6 @@ class AesGcmEncryption(
 **변경 사항:**
 - `private val cipher` 필드 삭제
 - `encrypt()` 메서드 내부에서 Cipher 인스턴스 생성
-
----
-
-## 참고 자료
-
-### 표준 문서
-- [NIST SP 800-38D: GCM 사용 가이드](https://csrc.nist.gov/publications/detail/sp/800-38d/final)
-- [RFC 5116: AEAD Cipher Modes](https://datatracker.ietf.org/doc/html/rfc5116)
-
-### 보안 권고
-- OWASP: [Cryptographic Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
-- 금융보안원: 전자금융거래 암호화 가이드라인
-
-### 성능 최적화
-- [Google Conscrypt: High-performance crypto library](https://github.com/google/conscrypt)
-- [Intel AES-NI: Hardware acceleration](https://www.intel.com/content/www/us/en/architecture-and-technology/advanced-encryption-standard-aes/data-protection-aes-general-technology.html)
 
 ---
 
