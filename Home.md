@@ -3,10 +3,10 @@
 [2. MariaDB와 PostgreSQL 선택에 대한 고찰](https://github.com/JJOK97/backend-test-v1/wiki/Maria-DB%EC%99%80-PostgreSQL-%EC%84%A0%ED%83%9D%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EC%B0%B0)  
 [3. 추가 제휴사 설정의 전략 설계](https://github.com/JJOK97/backend-test-v1/wiki/%EC%B6%94%EA%B0%80-%EC%A0%9C%ED%9C%B4%EC%82%AC-%EC%84%A4%EC%A0%95-%EA%B8%B0%EB%8A%A5%EC%9D%98-%EC%A0%84%EB%9E%B5-%EC%84%A4%EA%B3%84-%EA%B3%BC%EC%A0%95)  
 [4. AES 암호화 방식](https://github.com/JJOK97/backend-test-v1/wiki/AES-%EC%95%94%ED%98%B8%ED%99%94-%EB%B0%A9%EC%8B%9D)  
-[5. GCM이란?](https://github.com/JJOK97/backend-test-v1/wiki/GCM%EC%9D%B4%EB%9E%80%3F)
 
 <br>
 
 ## Trouble Shooting
 [0. Commit Convention](https://github.com/JJOK97/backend-test-v1/wiki/Commit-Convention)  
-[1. ktlint 문제 해결](https://github.com/JJOK97/backend-test-v1/wiki/ktlint-%EC%97%90%EB%9F%AC-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
+[1. ktlint 문제 해결](https://github.com/JJOK97/backend-test-v1/wiki/ktlint-%EC%97%90%EB%9F%AC-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)  
+[2. GCM 암호화 IV 재사용 오류](https://github.com/JJOK97/backend-test-v1/wiki/GCM%EC%9D%B4%EB%9E%80%3F)
