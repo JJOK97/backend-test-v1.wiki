@@ -27,7 +27,7 @@
 ## Trouble Shooting
 [0. Commit Convention](https://github.com/JJOK97/backend-test-v1/wiki/Commit-Convention)  
 [1. ktlint 문제 해결](https://github.com/JJOK97/backend-test-v1/wiki/ktlint-%EC%97%90%EB%9F%AC-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)  
-[2. GCM 암호화 IV 재사용 오류](https://github.com/JJOK97/backend-test-v1/wiki/GCM%EC%9D%B4%EB%9E%80%3F)  
+[2. GCM 암호화 IV 재사용 오류](https://github.com/JJOK97/backend-test-v1/wiki/GCM-%EC%95%94%ED%98%B8%ED%99%94-IV-%EC%9E%AC%EC%82%AC%EC%9A%A9-%EC%98%A4%EB%A5%98)  
 [3. Gradle 빌드시 발생한 오류와 해결 과정](https://github.com/JJOK97/backend-test-v1/wiki/Gradle-%EB%B9%8C%EB%93%9C-%EC%8B%A4%ED%96%89-%EC%8B%9C-%EB%B0%9C%EC%83%9D%ED%95%9C-%EC%98%A4%EB%A5%98%EC%99%80-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)  
 [4. MariaDB로 마이그레이션 중 기존 H2 설정과 충돌 문제 해결](https://github.com/JJOK97/backend-test-v1/wiki/MariaDB%EB%A1%9C-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-%EC%A4%91-%EA%B8%B0%EC%A1%B4-H2-%EC%84%A4%EC%A0%95%EA%B3%BC-%EC%B6%A9%EB%8F%8C-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)  
 [5. CRLF와 LF의 개행 문제](https://github.com/JJOK97/backend-test-v1/wiki/CRLF%EC%99%80-LF%EC%9D%98-%EA%B0%9C%ED%96%89-%EB%AC%B8%EC%A0%9C)  
