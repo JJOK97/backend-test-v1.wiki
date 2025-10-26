@@ -4,7 +4,7 @@
 
 ## Study
 [1. 결제 비즈니스 모델의 이해](https://github.com/JJOK97/backend-test-v1/wiki/%EA%B2%B0%EC%A0%9C-%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4-%EB%AA%A8%EB%8D%B8-%EC%9D%B4%ED%95%B4)  
-[2. 멀티 모듈과 헥사고널에 대한 이해 *]  
+[2. 멀티 모듈과 헥사고널에 대한 이해 *]()  
 [3. Kotlin + Spring와 Java + Spring의 비교 *](https://github.com/JJOK97/backend-test-v1/wiki/Java---Spring%EA%B3%BC-Kotlin---Spring%EC%9D%98-%EB%B9%84%EA%B5%90)  
 [4. GCM과 IV의 암호화 *](https://github.com/JJOK97/backend-test-v1/wiki/AES-%EC%95%94%ED%98%B8%ED%99%94-%EB%B0%A9%EC%8B%9D)  
 [5. 커서 기반 페이지네이션의 이해 *](https://github.com/JJOK97/backend-test-v1/wiki/%EC%BB%A4%EC%84%9C-%EA%B8%B0%EB%B0%98-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%84%A4%EC%9D%B4%EC%85%98%EC%9D%98-%EC%9D%B4%ED%95%B4)  
