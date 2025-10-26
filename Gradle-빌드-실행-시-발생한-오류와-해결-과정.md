@@ -76,4 +76,8 @@
   spring:
     config:
       import: optional:file:../../../.env[.properties]
-```
+  ```
+
+### 수정 (#6)  
+docker-compose가 도입되면서 .env를 전역적으로 사용 할 수 있게하는것이 확장성이 높다고 판단되어 파일 위치를 수정하였습니다.  
+application.yml을 비롯한 설정 파일에 명시적으로 경로 기재가 필요합니다.
