@@ -19,8 +19,7 @@
 [5. GCM과 IV의 암호화 *](https://github.com/JJOK97/backend-test-v1/wiki/GCM%EA%B3%BC-IV%EC%9D%98-%EC%95%94%ED%98%B8%ED%99%94)  
 [6. 커서 기반 페이지네이션의 이해 *](https://github.com/JJOK97/backend-test-v1/wiki/%EC%BB%A4%EC%84%9C-%EA%B8%B0%EB%B0%98-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%84%A4%EC%9D%B4%EC%85%98%EC%9D%98-%EC%9D%B4%ED%95%B4)   
 [7. PG사 추가 시 전략 설계 과정 *](https://github.com/JJOK97/backend-test-v1/wiki/PG%EC%82%AC-%EC%B6%94%EA%B0%80-%EC%8B%9C-%EC%A0%84%EB%9E%B5-%EC%84%A4%EA%B3%84-%EA%B3%BC%EC%A0%95)  
-[8. 로그와 메트릭을 활용한 운영지표 *](https://github.com/JJOK97/backend-test-v1/wiki/%EB%A1%9C%EA%B7%B8%EC%99%80-%EB%A9%94%ED%8A%B8%EB%A6%AD%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%9A%B4%EC%98%81%EC%A7%80%ED%91%9C)  
-[9. MariaDB와 PostgreSQL 선택에 대한 고찰 *](https://github.com/JJOK97/backend-test-v1/wiki/Maria-DB%EC%99%80-PostgreSQL-%EC%84%A0%ED%83%9D%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EC%B0%B0)   
+[8. MariaDB와 PostgreSQL 선택에 대한 고찰 *](https://github.com/JJOK97/backend-test-v1/wiki/Maria-DB%EC%99%80-PostgreSQL-%EC%84%A0%ED%83%9D%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EC%B0%B0)   
 
 <br>
 
