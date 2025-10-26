@@ -65,6 +65,7 @@
 <br>
 
   **2. .env 파일 위치 변경**
+변경 경로
 ```
 ~/.env -> ~/modules/bootstrap/api-payment-gateway/.env 
 ```
