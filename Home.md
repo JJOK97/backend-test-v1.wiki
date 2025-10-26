@@ -27,7 +27,8 @@
 ## Trouble Shooting
 [0. Commit Convention](https://github.com/JJOK97/backend-test-v1/wiki/Commit-Convention)  
 [1. ktlint 문제 해결](https://github.com/JJOK97/backend-test-v1/wiki/ktlint-%EC%97%90%EB%9F%AC-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)  
-[2. GCM 암호화 IV 재사용 오류](https://github.com/JJOK97/backend-test-v1/wiki/GCM%EC%9D%B4%EB%9E%80%3F)
+[2. GCM 암호화 IV 재사용 오류](https://github.com/JJOK97/backend-test-v1/wiki/GCM%EC%9D%B4%EB%9E%80%3F)  
+[3. Gradle 빌드시 발생한 오류와 해결 과정](https://github.com/JJOK97/backend-test-v1/wiki/Gradle-%EB%B9%8C%EB%93%9C-%EC%8B%A4%ED%96%89-%EC%8B%9C-%EB%B0%9C%EC%83%9D%ED%95%9C-%EC%98%A4%EB%A5%98%EC%99%80-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)  
 
 <br>
 
